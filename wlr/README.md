@@ -4,7 +4,8 @@ This repo is a collection of websites, links, and resources for teachers provide
 
 ## Websites
 **AI Collections**
-https://
+https://temp-mail.org - Temporary email address that expires after 1 hour
+
 
 
 ## Links
